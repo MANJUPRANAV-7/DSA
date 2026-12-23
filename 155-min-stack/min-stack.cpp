@@ -10,12 +10,8 @@ public:
             s.push({value,value});
         }
         else{
-            if(value<s.top().second){
-                s.push({value,value});
-            }
-            else{
-                s.push({value,s.top().second});
-            }
+            int minVal = min(value , s.top().second);
+            s.push({value , minVal});
         }
     }
     

@@ -4,8 +4,13 @@ public:
         unordered_map<int,int> m;
         stack <int> st;
         for(int i=nums2.size()-1 ; i>=0 ; i--){
-            while(!st.empty() && st.top()<=nums2[i]){
-                st.pop();
+            while(st.empty()!=1){
+                if(st.top()<=nums2[i]){
+                    st.pop();
+                }
+                else{
+                    break;
+                }
             }
             if(st.empty()){
                 m[nums2[i]]=-1;

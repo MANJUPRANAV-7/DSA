@@ -10,16 +10,16 @@ public:
             maxl = max(maxl,height[l]);
             maxr = max(maxr,height[r]);
             if(height[l]<height[r]){
-                l++;
                 if(height[l]<maxl){
                     water += (maxl-height[l]);
                 }
+                l++;
             }
             else {
-                r--;
                 if(height[r]<maxr){
                     water += (maxr-height[r]);
                 }
+                r--;
             }
         }
         return water ;

@@ -26,6 +26,6 @@ public:
         }
         bool l = isSameTree(p->left,q->left);
         bool r = isSameTree(p->right,q->right);
-        return (l&r);
+        return (l&&r);
     }
 };
